@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Özer Özdemir Official</title>
+
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style>
+body {
+    background: #000;
+    color: #d4af37;
+    font-family: Arial;
+    text-align: center;
+    margin-top: 100px;
+}
+img {
+    width: 350px;
+}
+button {
+    background: #d4af37;
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+.hidden {
+    display: none;
+}
+</style>
+
+<script>
+let pass = prompt("Erişim Kodu:");
+
+if(pass !== "ADAGEN9-2026") {
+    document.write("Erişim reddedildi.");
+} else {
+    document.addEventListener("DOMContentLoaded", () => {
+        document.getElementById("panel").classList.remove("hidden");
+    });
+}
+</script>
+
+</head>
+
+<body>
+
+<div id="panel" class="hidden">
+
+<img src="logo.png">
+
+<h2>Private Access Panel</h2>
+
+<p>Yetkili erişim sağlandı.</p>
+
+<br>
+
+<button onclick="window.location='adagen9.html'">ADAGEN 9</button>
+<button onclick="window.location='ada.html'">ADA AI</button>
+<button onclick="window.location='abg.html'">ABG</button>
+
+</div>
+
+</body>
+</html>
